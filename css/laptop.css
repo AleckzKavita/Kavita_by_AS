@@ -1,6 +1,6 @@
 @media screen and (width > 60rem) {
 
-    section, footer{
+    section  {
         max-width: 80rem;
         margin-inline: auto;
     }
@@ -122,7 +122,5 @@
     .footer__content--privacy a:hover {
         color: var(--cl__primary);
     }
-
-
 
 }
